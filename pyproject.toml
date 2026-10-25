@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-minimaxh3-audio-transplant"
+version = "0.1.0"
+description = "Exact cross-resolution MiniMax H3 audio-latent transplantation for ComfyUI"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/Molinist/ComfyUI-MiniMaxH3-Audio-Transplant"
+
+[tool.comfy]
+PublisherId = "theop"
+DisplayName = "MiniMax H3 Audio Transplant"
